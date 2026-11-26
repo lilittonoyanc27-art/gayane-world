@@ -82,7 +82,7 @@ export function DiaryView() {
                 {res.notes.map((n, i) => (
                   <div key={i} style={{ marginTop: 6 }}>
                     {n.wrong && n.wrong !== '—' && <><s>{n.wrong}</s> → <b>{n.right}</b></>}
-                    <div className="hy">🇦🇲 {n.hy}</div>
+                    <div className="hy exp">🇦🇲 {n.hy}</div>
                   </div>
                 ))}
               </div>
@@ -133,7 +133,7 @@ export function DictionaryView() {
       </div>
       {tab === 'mine' && (
         <>
-          <input className="txtin" placeholder="Buscar… / Որոնել…" value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={(e) => e.stopPropagation()} style={{ width: '100%', marginBottom: 8 }} />
+          <input className="txtin" placeholder="Buscar…" value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={(e) => e.stopPropagation()} style={{ width: '100%', marginBottom: 8 }} />
           {list.length === 0 && <EsHy es="Toca cualquier palabra en español y pulsa «➕» para guardarla aquí." hy="Հպիր ցանկացած իսպաներեն բառի և սեղմիր «➕»՝ այստեղ պահպանելու համար։" />}
           {list.map((e) => (
             <div key={e.es} className="list-item between">
@@ -305,7 +305,7 @@ export function ProfileView() {
           {s.mistakes.slice(0, 60).map((m) => (
             <div key={m.t} className="list-item" style={{ display: 'block' }}>
               <span className="tag">{m.ctx}</span> <s>{m.wrong}</s> → <b>{m.right}</b>
-              <div className="hy">🇦🇲 {m.hy}</div>
+              <div className="hy exp">🇦🇲 {m.hy}</div>
             </div>
           ))}
         </div>
@@ -445,7 +445,7 @@ export function FindView({ id }: { id: string }) {
       <h2>🔍 {spawn.es}</h2>
       <div className="sub">{spawn.hy}</div>
       <div className="feedback info" style={{ fontSize: 17 }}><Es t={spawn.clue.es} hy={spawn.clue.hy} /></div>
-      <details style={{ margin: '6px 0' }}><summary className="hy">🇦🇲 Թարգմանություն</summary><div className="hy">{spawn.clue.hy}</div></details>
+      <details style={{ margin: '6px 0' }}><summary className="hy exp">🇦🇲 Թարգմանություն</summary><div className="hy">{spawn.clue.hy}</div></details>
       {spawn.riddle ? (
         <>
           <EsHy es={spawn.riddle.q} hy={spawn.riddle.hy} big />
@@ -496,8 +496,8 @@ export function StartScreen() {
             </div>
             <h3>Modo de juego</h3>
             <div className="tabs" style={{ justifyContent: 'center' }}>
-              <button className={mode === 'story' ? 'on' : ''} onClick={() => setMode('story')}>📖 Historia · Պատմություն</button>
-              <button className={mode === 'free' ? 'on' : ''} onClick={() => setMode('free')}>🌈 Libre · Ազատ</button>
+              <button className={mode === 'story' ? 'on' : ''} onClick={() => setMode('story')}>📖 Historia</button>
+              <button className={mode === 'free' ? 'on' : ''} onClick={() => setMode('free')}>🌈 Libre</button>
             </div>
           </>
         )}
@@ -511,8 +511,8 @@ export function StartScreen() {
         }}>
           {s.started ? '▶ Continuar' : '✨ Empezar mi aventura'}
         </button>
-        {s.started && <div className="hy" style={{ marginTop: 8 }}>Nivel {playerLevel(s.xp)} · {s.missionsDone.length}/60 misiones · {s.euros.toFixed(2)} €</div>}
-        <div className="hy" style={{ marginTop: 14 }}>💡 Toca cualquier palabra en español para ver la traducción · Հպիր ցանկացած իսպաներեն բառի՝ թարգմանությունը տեսնելու համար</div>
+        {s.started && <div className="hy exp" style={{ marginTop: 8 }}>Nivel {playerLevel(s.xp)} · {s.missionsDone.length}/60 misiones · {s.euros.toFixed(2)} €</div>}
+        <div className="hy exp" style={{ marginTop: 14 }}>💡 Toca cualquier palabra en español para ver la traducción.</div>
         <div className="hy">{levelIdx(level) >= 0 ? '' : ''}</div>
       </div>
     </div>

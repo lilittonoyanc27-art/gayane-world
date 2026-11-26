@@ -89,7 +89,7 @@ function TrueFalseGame({ level, onFinish }: GameProps) {
         </div>
       ) : (
         <>
-          <div className={'feedback ' + (ans === t.ok ? 'ok' : 'bad')}>{ans === t.ok ? '¡Correcto!' : '¡Incorrecto!'} Es <b>{t.ok ? 'verdadero' : 'falso'}</b>.<div className="hy">🇦🇲 {t.hy}</div></div>
+          <div className={'feedback ' + (ans === t.ok ? 'ok' : 'bad')}>{ans === t.ok ? '¡Correcto!' : '¡Incorrecto!'} Es <b>{t.ok ? 'verdadero' : 'falso'}</b>.<div className="hy exp">🇦🇲 {t.hy}</div></div>
           <button className="btn" style={{ marginTop: 8 }} onClick={() => { if (i + 1 >= rounds.length) onFinish((ok / rounds.length) * 100); else { setI(i + 1); setAns(null) } }}>Siguiente ▶</button>
         </>
       )}

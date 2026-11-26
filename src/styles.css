@@ -174,3 +174,8 @@ textarea { width: 100%; border: 2px solid var(--lilac-l); border-radius: 14px; p
   .lanes { height: 300px; }
   .hide-sm { display: none !important; }
 }
+
+/* Armenian is shown only on demand (tap a Spanish word). Error explanations stay visible. */
+.hy:not(.exp) { display: none !important; }
+.wpop .hy { display: inline !important; }
+.toast small { display: none; }

@@ -108,7 +108,7 @@ export function DialogView({ id }: { id: string }) {
           <Dot color={color} label={npcName} />
           <div>
             <h2 style={{ margin: 0 }}>{npcName}</h2>
-            <div className="sub" style={{ margin: 0 }}>{d.title} · <span className="hy">{NPCS[d.npc]?.roleHy}</span></div>
+            <div className="sub" style={{ margin: 0 }}>{d.title}</div>
           </div>
         </div>
         <div ref={scroller} style={{ maxHeight: '45vh', overflow: 'auto', padding: '4px 2px' }}>
@@ -131,7 +131,7 @@ export function DialogView({ id }: { id: string }) {
                       <s>{n.wrong}</s> → <b>{n.right}</b>{' '}
                     </>
                   )}
-                  <div className="hy">🇦🇲 {n.hy}</div>
+                  <div className="hy exp">🇦🇲 {n.hy}</div>
                 </div>
               ))}
             </div>
@@ -152,7 +152,7 @@ export function DialogView({ id }: { id: string }) {
         )}
         {node && !fb && node.input && (
           <div style={{ marginTop: 10 }}>
-            <div className="feedback info">✍️ <b>Responde con tus propias palabras.</b> <div className="hy">🇦🇲 {node.input.hint}</div></div>
+            <div className="feedback info">✍️ <b>Responde con tus propias palabras.</b> <div className="hy exp">🇦🇲 {node.input.hint}</div></div>
             <SpanishInput value={text} onChange={setText} onSubmit={submit} autoFocus />
             <button className="btn small ghost" style={{ marginTop: 6 }} onClick={() => setText(sub(node.input!.model))}>💡 Ver un ejemplo</button>
           </div>
@@ -197,7 +197,7 @@ export function PracticeView({ phrases, after }: { phrases: { es: string; hy: st
     return (
       <Panel>
         <h2>¡Práctica completada!</h2>
-        <div className="sub">Վարժությունն ավարտված է</div>
+        
         <div className="feedback ok">
           Has acertado {score} de {items.length}. +{score * 10} XP
         </div>

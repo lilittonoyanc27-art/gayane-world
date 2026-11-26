@@ -128,7 +128,7 @@ export function DanceView({ style, competition }: { style: string; competition?:
     return (
       <Panel>
         <h2>{st.emoji} {competition ? 'Concurso de baile' : st.es}</h2>
-        <div className="sub">{competition ? 'Պարային մրցույթ' : st.hy} · {st.bpm} BPM</div>
+        <div className="sub">{st.bpm} BPM</div>
         <div className="feedback info">
           <Es t="Escucha a la profe y sigue el ritmo. Pulsa la flecha correcta cuando la instrucción llegue a la línea." hy="Լսիր ուսուցչուհուն և հետևիր ռիթմին։ Սեղմիր ճիշտ սլաքը, երբ հրահանգը հասնի գծին։" />
           <div className="hy">Լսիր ուսուցչուհուն և հետևիր ռիթմին։ Սեղմիր ճիշտ սլաքը, երբ հրահանգը հասնի գծին։</div>

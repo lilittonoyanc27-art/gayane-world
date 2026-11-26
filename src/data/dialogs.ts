@@ -45,8 +45,8 @@ export interface NPCInfo {
 }
 
 export const NPCS: Record<string, NPCInfo> = {
-  mama: { id: 'mama', name: 'Mamá (Anahit)', role: 'tu madre', roleHy: 'մայրդ', color: '#c9a0dc', hair: '#2a1a14', hairStyle: 'bun', skin: '#f0cdb4', personality: 'cariñosa' },
-  papa: { id: 'papa', name: 'Papá (Armen)', role: 'tu padre', roleHy: 'հայրդ', color: '#7d8fb3', hair: '#2a2a2a', hairStyle: 'short', skin: '#e6c0a2', personality: 'bromista' },
+  mama: { id: 'mama', name: 'Mamá', role: 'tu madre', roleHy: 'մայրդ', color: '#c9a0dc', hair: '#2a1a14', hairStyle: 'bun', skin: '#f0cdb4', personality: 'cariñosa' },
+  papa: { id: 'papa', name: 'Papá', role: 'tu padre', roleHy: 'հայրդ', color: '#7d8fb3', hair: '#2a2a2a', hairStyle: 'short', skin: '#e6c0a2', personality: 'bromista' },
   lucia: { id: 'lucia', name: 'Lucía', role: 'amiga bailarina', roleHy: 'պարող ընկերուհի', color: '#f28aa8', hair: '#5a2d1a', hairStyle: 'ponytail', skin: '#f2cfb5', personality: 'enérgica y divertida' },
   sofia: { id: 'sofia', name: 'Sofía', role: 'amiga fashionista', roleHy: 'նորաձևության սիրահար ընկերուհի', color: '#b79ce6', hair: '#d6b06a', hairStyle: 'long', skin: '#f6dcc8', personality: 'creativa' },
   valentina: { id: 'valentina', name: 'Valentina', role: 'amiga argentina', roleHy: 'արգենտինացի ընկերուհի', color: '#7fc4c9', hair: '#1c1412', hairStyle: 'curly', skin: '#d9a888', personality: 'curiosa y lectora' },

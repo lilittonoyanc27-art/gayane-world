@@ -166,7 +166,7 @@ function MillonarioGame({ level, onFinish }: GameProps) {
       {showHint && picked === null && <div className="feedback info">📞 Mamá: «Creo que es la {['A', 'B', 'C', 'D'][q.answer]}…»<div className="hy">{q.explain}</div></div>}
       {picked !== null && (
         <>
-          <div className={'feedback ' + (picked === q.answer ? 'ok' : 'bad')}>{picked === q.answer ? '¡Respuesta correcta!' : '¡Oh, no!'}<div className="hy">🇦🇲 {q.explain}</div></div>
+          <div className={'feedback ' + (picked === q.answer ? 'ok' : 'bad')}>{picked === q.answer ? '¡Respuesta correcta!' : '¡Oh, no!'}<div className="hy exp">🇦🇲 {q.explain}</div></div>
           <button className="btn" style={{ marginTop: 8 }} onClick={() => {
             if (picked !== q.answer) return onFinish((i / qs.length) * 100)
             if (i + 1 >= qs.length) return onFinish(100)
@@ -429,7 +429,7 @@ function MazeGame({ level, onFinish }: GameProps) {
             }} />
             {picked !== null && (
               <>
-                <div className="hy">🇦🇲 {ds[q].q.explain}</div>
+                <div className="hy exp">🇦🇲 {ds[q].q.explain}</div>
                 <button className="btn" style={{ marginTop: 6 }} onClick={() => {
                   if (picked === ds[q].q.answer) {
                     const nd = [...ds]; nd[q] = { ...nd[q], open: true }; setDs(nd); setPos([nd[q].x, nd[q].y])
@@ -596,7 +596,7 @@ function FixErrorGame({ level, onFinish }: GameProps) {
       ))}
       {res !== null && (
         <>
-          <div className={'feedback ' + (res ? 'ok' : 'bad')}>✅ <Es t={e.right} /><div className="hy">🇦🇲 {e.hy}</div></div>
+          <div className={'feedback ' + (res ? 'ok' : 'bad')}>✅ <Es t={e.right} /><div className="hy exp">🇦🇲 {e.hy}</div></div>
           <button className="btn" style={{ marginTop: 8 }} onClick={() => { if (i + 1 >= rounds.length) onFinish((ok / rounds.length) * 100); else { setI(i + 1); setV(rounds[i + 1].wrong); setRes(null) } }}>Siguiente ▶</button>
         </>
       )}

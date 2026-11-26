@@ -114,14 +114,14 @@ export default function HUD() {
 
       {!s.overlay && (
         <div className="side-menu">
-          <button onClick={() => s.open({ kind: 'missions' })}>🎯<span>Misiones · Առաքելություններ</span></button>
-          <button onClick={() => s.open({ kind: 'games' })}>🎮<span>Minijuegos · Խաղեր</span></button>
-          <button onClick={() => s.open({ kind: 'dictionary' })}>📚<span>Mi diccionario · Բառարան</span></button>
-          <button onClick={() => s.open({ kind: 'diary' })}>📔<span>Mi diario · Օրագիր</span></button>
-          <button onClick={() => s.open({ kind: 'phone' })}>📱<span>Móvil · Հեռախոս</span></button>
-          <button onClick={() => s.open({ kind: 'wardrobe' })}>👗<span>Armario · Պահարան</span></button>
-          <button onClick={() => s.open({ kind: 'profile' })}>👤<span>Perfil · Պրոֆիլ</span></button>
-          <button onClick={() => s.open({ kind: 'help' })}>❓<span>Ayuda · Օգնություն</span></button>
+          <button onClick={() => s.open({ kind: 'missions' })}>🎯<span>Misiones</span></button>
+          <button onClick={() => s.open({ kind: 'games' })}>🎮<span>Minijuegos</span></button>
+          <button onClick={() => s.open({ kind: 'dictionary' })}>📚<span>Mi diccionario</span></button>
+          <button onClick={() => s.open({ kind: 'diary' })}>📔<span>Mi diario</span></button>
+          <button onClick={() => s.open({ kind: 'phone' })}>📱<span>Móvil</span></button>
+          <button onClick={() => s.open({ kind: 'wardrobe' })}>👗<span>Armario</span></button>
+          <button onClick={() => s.open({ kind: 'profile' })}>👤<span>Perfil</span></button>
+          <button onClick={() => s.open({ kind: 'help' })}>❓<span>Ayuda</span></button>
         </div>
       )}
 
@@ -131,7 +131,7 @@ export default function HUD() {
             <div className="prompt">
               <b>{s.nearby.es}</b>
               {s.nearby.hy && <div className="hy">{s.nearby.hy}</div>}
-              {!showJoy && <div className="hy">Pulsa E · Սեղմիր E</div>}
+              {!showJoy && <div className="hy exp">Pulsa E</div>}
             </div>
           )}
           <div className="row">
