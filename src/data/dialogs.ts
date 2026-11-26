@@ -69,7 +69,7 @@ export const DIALOGS: Dialog[] = [
   {
     id: 'mama_ayuda', npc: 'mama', title: 'Ayudar en casa', start: 'a',
     nodes: {
-      a: { speaker: 'mama', es: '¡Buenos días, cariño! Hoy tenemos mucho que hacer en casa.', hy: 'Բարի լույս, սիրելիս։ Այսօր տանը շատ գործ ունենք։', options: [
+      a: { speaker: 'mama', es: '¡Buenos días! Hoy tenemos mucho que hacer en casa.', hy: 'Բարի լույս։ Այսօր տանը շատ գործ ունենք։', options: [
         o('¿En qué puedo ayudarte?', 'Ինչո՞վ կարող եմ օգնել քեզ։', 'b', { xp: 5 }),
         o('Ahora no puedo, mamá.', 'Հիմա չեմ կարող, մամ։', 'c'),
       ] },
@@ -125,7 +125,7 @@ export const DIALOGS: Dialog[] = [
   {
     id: 'papa_charla', npc: 'papa', title: 'Charla con papá', start: 'a',
     nodes: {
-      a: { speaker: 'papa', es: '¡Hola, campeona! ¿Qué tal el día?', hy: 'Բարև, չեմպիոն։ Ինչպե՞ս անցավ օրը։', input: {
+      a: { speaker: 'papa', es: '¡Hola, Gayane! ¿Qué tal el día?', hy: 'Բարև, Գայանե։ Ինչպե՞ս անցավ օրը։', input: {
         hint: 'Պատմիր, թե ինչ ես արել այսօր (Pretérito Perfecto)։ Օր.՝ «Hoy he bailado y he ido al súper».',
         model: 'Hoy he ido al centro deportivo y he bailado salsa.',
         routes: [

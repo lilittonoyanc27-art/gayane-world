@@ -15,7 +15,7 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: 'ama_casa', es: 'Reina del hogar (20 tareas)', hy: 'Տան թագուհի (20 գործ)', icon: '👑', check: (s) => (s.stats.chore || 0) >= 20 },
   { id: 'chef', es: 'Chef en prácticas (5 recetas)', hy: 'Սկսնակ խոհարար (5 բաղադրատոմս)', icon: '👩‍🍳', check: (s) => (s.stats.cook || 0) >= 5 },
   { id: 'bailarina', es: 'Bailarina (10 bailes)', hy: 'Պարուհի (10 պար)', icon: '💃', check: (s) => (s.stats.dance || 0) >= 10 },
-  { id: 'campeona', es: 'Campeona de baile', hy: 'Պարի չեմպիոն', icon: '🏆', check: (s) => s.missionsDone.includes('c3_concurso') },
+  { id: 'campeona', es: 'Ganadora del concurso de baile', hy: 'Պարային մրցույթի հաղթող', icon: '🏆', check: (s) => s.missionsDone.includes('c3_concurso') },
   { id: 'viajera', es: 'Viajera (3 ciudades)', hy: 'Ճանապարհորդ (3 քաղաք)', icon: '🧳', check: (s) => s.passport.length >= 3 },
   { id: 'trotamundos', es: 'Trotamundos (todas las ciudades)', hy: 'Աշխարհագնաց (բոլոր քաղաքները)', icon: '🌍', check: (s) => s.passport.length >= 11 },
   { id: 'coleccionista', es: 'Coleccionista (5 recuerdos)', hy: 'Հավաքորդ (5 հուշանվեր)', icon: '🎁', check: (s) => s.souvenirs.length >= 5 },
